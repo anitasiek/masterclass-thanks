@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>You're in! Free Masterclass with Anita Siek</title>
+<meta name="description" content="Your seat for The 20-Hour CEO™ masterclass is confirmed. Next step: book a 20-minute Scale Brainstorm with a Scale Strategist from Anita's team.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f9f9f7;--ink:#2a1414;--head:#740605;--soft:#6d5a5a;--line:#e8e1df;--card:#ffffff;
+  --maroon:#740605;--lilac:#e3d1fb;--orange:#ff6a2b;--lime:#e4eb50;--sky:#d9f0fe;--butter:#fee295;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.02;text-wrap:balance;margin:0 0 .45em;color:var(--head);letter-spacing:-.01em}
+h1{font-size:clamp(34px,4vw,56px);line-height:1.02}
+h2{font-size:clamp(34px,3.8vw,52px);line-height:1.04}
+h3{font-size:clamp(25px,2.2vw,31px);line-height:1.1}
+p{margin:0 0 1em}
+.cap{font-family:Archivo,Inter,sans-serif;font-stretch:125%;font-weight:800;text-transform:uppercase;letter-spacing:.02em}
+.wrap{max-width:1280px;margin:0 auto;padding:0 max(5vw,18px)}
+.narrow{max-width:900px}
+.band{padding:clamp(56px,8vw,110px) 0}
+.center{text-align:center}
+
+/* highlighter marks */
+.hl{background:linear-gradient(100deg,transparent 0 2%,var(--butter) 3% 96%,transparent 98%);padding:0 .12em;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hl.l{background:linear-gradient(100deg,transparent 0 2%,var(--lilac) 3% 96%,transparent 98%)}
+.hl.g{background:linear-gradient(100deg,transparent 0 2%,var(--lime) 3% 96%,transparent 98%)}
+.hl.s{background:linear-gradient(100deg,transparent 0 2%,var(--sky) 3% 96%,transparent 98%)}
+
+/* ticker */
+.ticker{background:var(--maroon);color:var(--butter);overflow:hidden;white-space:nowrap;font-size:13px;padding:9px 0}
+.ticker.big{background:var(--orange);color:var(--maroon);font-size:clamp(22px,3vw,38px);padding:22px 0}
+.ticker.big .dot{color:var(--lime)}
+.track{display:inline-flex;gap:2.2em;animation:tick 38s linear infinite;padding-left:2.2em}
+.ticker.big .track{animation-duration:30s}
+.track span{display:inline-flex;gap:2.2em;align-items:center}
+.track i{font-style:normal}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.track{animation:none}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;background:var(--maroon);color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:14px 30px;border-radius:999px;border:2px solid var(--maroon);transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px);background:#5c0504}
+.btn.light{background:var(--butter);color:var(--maroon);border-color:var(--butter)}
+.btn.light:hover{background:#fff;border-color:#fff}
+
+/* hero: confirmation */
+.hero{background:var(--lilac);padding:clamp(32px,4vw,52px) 0 clamp(28px,3.5vw,44px);text-align:center}
+.eyebrow{display:inline-block;background:var(--lime);color:var(--maroon);font-size:12px;padding:5px 12px;transform:rotate(-2deg);margin-bottom:22px}
+.hero h1{max-width:15em;margin-left:auto;margin-right:auto}
+.hero .lede{font-size:clamp(16px,1.4vw,18px);max-width:34em;margin:0 auto .6em}
+.hero .lede b{color:var(--head)}
+.event-pill{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:.4em 1em;align-items:center;background:var(--bg);border-radius:999px;padding:10px 22px;box-shadow:0 14px 30px -18px rgba(60,10,10,.45);margin:4px 0 14px}
+.event-pill .cap{color:var(--maroon);font-size:13px}
+.event-pill a{font-family:"Instrument Serif",serif;font-size:18px;color:var(--orange)}
+.small{font-size:14px;color:var(--soft);margin:0}
+.small a{color:var(--maroon);font-weight:600}
+
+/* next step */
+.next{background:linear-gradient(to bottom,var(--orange) 0 58%,var(--bg) 58% 100%);padding:clamp(56px,7vw,96px) 0 0;text-align:center}
+.step-tag{display:inline-block;background:var(--maroon);color:var(--butter);font-size:clamp(18px,1.8vw,24px);padding:8px 18px;transform:rotate(-2deg);margin-bottom:24px}
+.next h2{color:#fff;max-width:17em;margin-left:auto;margin-right:auto}
+.next .lede{font-size:clamp(17px,1.5vw,19px);max-width:36em;margin:0 auto 36px;color:#fff}
+.next .lede b{background:var(--butter);color:var(--maroon);padding:0 .2em;border-radius:4px}
+.video{max-width:880px;margin:0 auto;border:12px solid var(--lime);background:#000;box-shadow:0 24px 60px -24px rgba(60,10,10,.5);transform:rotate(-1deg)}
+.video .ratio{position:relative;padding-top:56.25%}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-note{margin:26px 0 0;font-family:"Instrument Serif",serif;font-size:clamp(22px,2vw,28px);color:var(--head)}
+
+/* how the call works */
+.how{padding-top:clamp(24px,3vw,40px)}
+.how-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,72px);align-items:center}
+.photo{border:12px solid var(--lilac);background:#fff;box-shadow:0 18px 40px -18px rgba(60,10,10,.45);transform:rotate(-4deg)}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 25%}
+.steps{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:18px}
+.steps li{display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:start;background:var(--card);border:1px solid var(--line);padding:22px 24px;box-shadow:0 14px 30px -22px rgba(60,10,10,.35)}
+.steps .num{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:22px;color:var(--maroon)}
+.steps li:nth-child(1) .num{background:var(--sky)}
+.steps li:nth-child(2) .num{background:var(--butter)}
+.steps li:nth-child(3) .num{background:var(--lime)}
+.steps strong{display:block;font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(23px,2vw,28px);line-height:1.1;color:var(--head);margin-bottom:4px}
+.steps p{margin:0;color:#3d2a2a}
+
+/* two outcomes */
+.outcomes{background:var(--maroon);color:#fff;text-align:center}
+.outcomes h2{color:#fff}
+.kicker{display:inline-block;background:var(--butter);color:var(--orange);font-size:13px;padding:3px 8px;margin-bottom:22px}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:44px auto 0;max-width:960px;text-align:left}
+.note-card{padding:34px 30px 44px;box-shadow:0 18px 36px -18px rgba(0,0,0,.45);color:var(--ink)}
+.note-card .cap{display:block;font-size:12px;color:var(--maroon);margin-bottom:12px}
+.note-card p{font-family:"Instrument Serif",serif;font-size:clamp(24px,2.1vw,29px);line-height:1.15;color:var(--head);margin:0}
+.note-card:nth-child(1){background:var(--sky);transform:rotate(-2deg)}
+.note-card:nth-child(2){background:var(--butter);transform:rotate(1.5deg)}
+.winwin{font-family:"Instrument Serif",serif;font-size:clamp(30px,3.4vw,46px);line-height:1.08;margin:56px auto 0;max-width:20em}
+.winwin .hl{color:var(--maroon)}
+
+/* session agenda */
+.grid4{display:grid;grid-template-columns:1fr 1fr;margin-top:48px;gap:0}
+.cell{padding:clamp(28px,3.5vw,46px)}
+.cell:nth-child(1){background:var(--lime)}
+.cell:nth-child(2){background:var(--sky)}
+.cell:nth-child(3){background:var(--butter)}
+.cell:nth-child(4){background:var(--lilac)}
+.icon{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;margin-bottom:24px;font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:30px;color:var(--maroon)}
+.cell:nth-child(1) .icon{background:var(--lilac)}
+.cell:nth-child(2) .icon{background:var(--butter)}
+.cell:nth-child(3) .icon{background:var(--orange)}
+.cell:nth-child(4) .icon{background:var(--sky)}
+.cell p{color:#3d2a2a;font-size:15.5px;max-width:34em;margin:0}
+
+/* booking */
+.book{padding:clamp(36px,4vw,56px) 0 clamp(40px,5vw,70px)}
+.how{padding-top:clamp(40px,5vw,70px)}
+.book h2{max-width:16em;margin-left:auto;margin-right:auto}
+.book .lede{max-width:34em;margin:0 auto 32px;font-size:17px}
+.cal-card{background:var(--card);border-radius:14px;box-shadow:0 24px 60px -24px rgba(60,10,10,.45);overflow:hidden;max-width:1060px;margin:0 auto}
+.calendly-inline-widget{min-width:320px;height:720px}
+
+/* footer */
+footer{background:var(--maroon);color:#fff;padding:40px 0 0;overflow:hidden}
+.foot-note{text-align:center;font-size:14px;opacity:.85;margin:0 0 34px}
+.foot-note a{color:var(--butter)}
+.wordmark{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:12.4vw;line-height:.82;white-space:nowrap;display:flex;justify-content:space-between;padding:0 2.5vw;margin:0 0 -0.1em;letter-spacing:-.01em}
+.wordmark span:first-child{color:var(--lilac)}
+.wordmark span:last-child{color:var(--orange)}
+
+/* responsive */
+@media (max-width:900px){
+  .next{background:linear-gradient(to bottom,var(--orange) 0 66%,var(--bg) 66% 100%)}
+  .how-grid{grid-template-columns:1fr}
+  .how-grid .photo{width:min(320px,80%);margin:0 auto}
+  .notes{grid-template-columns:1fr;max-width:480px}
+  .grid4{grid-template-columns:1fr}
+  .steps li{grid-template-columns:44px 1fr;padding:18px}
+  .steps .num{width:44px;height:44px;font-size:18px}
+  .calendly-inline-widget{height:1000px}
+}
+</style>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '319959408553114');
+fbq('track', 'PageView');
+fbq('track', 'CompleteRegistration', {content_name:'20-Hour CEO Masterclass'});
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=319959408553114&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<!-- top ticker -->
+<div class="ticker cap" aria-label="You're in. The 20-Hour CEO masterclass, 17 December 2026.">
+  <div class="track" aria-hidden="true">
+    <span>You're in <i>•</i> The 20-Hour CEO™ masterclass <i>•</i> 17 December 2026</span>
+    <span>You're in <i>•</i> The 20-Hour CEO™ masterclass <i>•</i> 17 December 2026</span>
+  </div>
+</div>
+
+<!-- hero: confirmation -->
+<header class="hero">
+  <div class="wrap">
+    <h1>Boom! Your seat? <span class="hl">Locked and loaded.</span></h1>
+    <p class="lede">An email is on the way with <b>all of the details</b>.</p>
+    <div class="event-pill">
+      <span class="cap">17 December 2026 · 6:30 PM AEST</span>
+      <a href="https://www.timeanddate.com/worldclock/fixedtime.html?msg=The+20-Hour+CEO+Masterclass&amp;iso=20261217T1830&amp;p1=47" target="_blank" rel="noopener">Convert to your timezone</a>
+    </div>
+    <p class="small">Can't see the email after 10 minutes? Check your spam folder or <a href="mailto:hello@wordfettigroup.com">email us</a>.</p>
+  </div>
+</header>
+
+<!-- next step + video -->
+<section class="next">
+  <div class="wrap">
+    <span class="step-tag cap">Next step</span>
+    <h2>Book a 20-minute Scale Brainstorm with a Scale Strategist from my team!</h2>
+    <p class="lede">If you're a business owner doing <b>over $5k per month</b>, you might just be a few strategies, tactics and tools away from doubling your revenue and reclaiming 10+ hours per week.</p>
+    <div class="video">
+      <div class="ratio">
+        <iframe src="https://player.vimeo.com/video/1245361913?autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="masterclass-thank-you_captions_edited"></iframe>
+      </div>
+    </div>
+    <p class="video-note">Watch this first, then grab your spot below.</p>
+  </div>
+</section>
+
+<!-- booking -->
+<section class="book" id="book">
+  <div class="wrap center">
+    <h2>Book your <span class="hl">Scale Session</span></h2>
+    <p class="lede">Pick a time that suits you. It's 20 minutes, it's free, and you'll walk away with clarity either way.</p>
+    <div class="cal-card">
+      <div class="calendly-inline-widget" data-url="https://calendly.com/d/dvb9-kd4-yct/private-scale-session?hide_gdpr_banner=1&amp;primary_color=740605"></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- how the call works -->
+<section class="band how">
+  <div class="wrap narrow">
+    <div>
+      <h2 class="center">Here's <span class="hl l">how the call works:</span></h2>
+      <ol class="steps">
+        <li>
+          <span class="num">1</span>
+          <div>
+            <strong>We look under the hood.</strong>
+            <p>We'll go through what you sell, how you get clients and where your time goes, so we can spot what's really slowing you down.</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">2</span>
+          <div>
+            <strong>We get clear on where you're headed.</strong>
+            <p>What do you want the business to look like in 12 months? 3 years? How much do you want to make, and how much do you want to work?</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">3</span>
+          <div>
+            <strong>We map the gap.</strong>
+            <p>You'll leave knowing the biggest bottleneck between here and there, and what to focus on next.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- two outcomes -->
+<section class="outcomes band">
+  <div class="wrap">
+    <span class="kicker cap">Then one of two things happens</span>
+    <h2>Either way, you stop guessing.</h2>
+    <div class="notes">
+      <div class="note-card">
+        <span class="cap">Option 1</span>
+        <p>If we think we can help you or get you there faster, we'll show you how that could look.</p>
+      </div>
+      <div class="note-card">
+        <span class="cap">Option 2</span>
+        <p>If we don't, we'll tell you straight. No hard feelings, no awkward follow-ups. You'll still walk away knowing your next move.</p>
+      </div>
+    </div>
+    <p class="winwin"><span class="hl">#winwin!</span></p>
+  </div>
+</section>
+
+<!-- big ticker -->
+<div class="ticker big cap" aria-label="Ready to scale with structure, not stress?">
+  <div class="track" aria-hidden="true">
+    <span>Ready to scale with structure, not stress? <i class="dot">•</i> Ready to scale with structure, not stress? <i class="dot">•</i></span>
+    <span>Ready to scale with structure, not stress? <i class="dot">•</i> Ready to scale with structure, not stress? <i class="dot">•</i></span>
+  </div>
+</div>
+
+<!-- session agenda -->
+<section class="band">
+  <div class="wrap">
+    <h2 class="center" style="max-width:16em;margin:0 auto">In this <span class="hl g">fast-paced</span> session, we will:</h2>
+    <div class="grid4">
+      <div class="cell">
+        <div class="icon">1</div>
+        <h3>Look at your business strategy</h3>
+        <p>We'll review your <strong>business strategy, offer architecture, pricing for profit, and positioning</strong> to see what is and isn't working.</p>
+      </div>
+      <div class="cell">
+        <div class="icon">2</div>
+        <h3>Review your messaging, lead and sales systems</h3>
+        <p>And identify what's possible for you to have flowy funnels that sell on repeat in the next 90 days.</p>
+      </div>
+      <div class="cell">
+        <div class="icon">3</div>
+        <h3>Uncover the #1 bottleneck</h3>
+        <p>The one restricting your growth and holding you back from scaling: <em>systems, automations, team, growth through scale (e.g. ads) or something else.</em></p>
+      </div>
+      <div class="cell">
+        <div class="icon">4</div>
+        <h3>Develop a 3-step action plan</h3>
+        <p>One that will get you results in your business ASAP.</p>
+      </div>
+    </div>
+    <p class="center" style="margin-top:48px"><a class="btn" href="#book">Book your Scale Session</a></p>
+  </div>
+</section>
+
+<!-- footer -->
+<footer>
+  <p class="foot-note">Questions? Email <a href="mailto:hello@wordfettigroup.com">hello@wordfettigroup.com</a></p>
+  <div class="wordmark" aria-hidden="true"><span>ANITA</span><span>SIEK</span></div>
+</footer>
+
+<script src="https://player.vimeo.com/api/player.js"></script>
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<script>
+/* Meta Pixel: fire a Schedule event once when a Calendly booking is completed */
+(function(){var sent=false;window.addEventListener('message',function(e){
+  if(sent||!e.data||typeof e.data.event!=='string')return;
+  if(e.data.event==='calendly.event_scheduled'){sent=true;if(window.fbq)fbq('track','Schedule',{content_name:'Private Scale Session'});}
+});})();
+</script>
+</body>
+</html>
