@@ -49,7 +49,7 @@ p{margin:0 0 1em}
 @media (prefers-reduced-motion:reduce){.track{animation:none}}
 
 /* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;background:var(--maroon);color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:14px 30px;border-radius:999px;border:2px solid var(--maroon);transition:transform .15s,background .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;background:var(--maroon);color:#fff;text-decoration:none;font-weight:800;font-size:clamp(18px,1.6vw,22px);padding:20px 48px;border-radius:999px;letter-spacing:.01em;box-shadow:0 14px 30px -14px rgba(60,10,10,.55);border:2px solid var(--maroon);transition:transform .15s,background .15s}
 .btn:hover{transform:translateY(-2px);background:#5c0504}
 .btn.light{background:var(--butter);color:var(--maroon);border-color:var(--butter)}
 .btn.light:hover{background:#fff;border-color:#fff}
@@ -124,8 +124,8 @@ p{margin:0 0 1em}
 .book h2{max-width:16em;margin-left:auto;margin-right:auto}
 .book .lede{max-width:34em;margin:0 auto 32px;font-size:17px}
 .cal-card{background:var(--card);border-radius:14px;box-shadow:0 24px 60px -24px rgba(60,10,10,.45);overflow:hidden;max-width:1060px;margin:0 auto}
-.calendly-inline-widget{min-width:300px;height:700px;transition:height .2s}
-.calendly-inline-widget iframe{width:100%;height:100%}
+.calendly-inline-widget{min-width:300px;height:700px;min-height:700px!important}
+.calendly-inline-widget iframe{width:100%;height:100%;min-height:700px}
 
 /* footer */
 footer{background:var(--maroon);color:#fff;padding:40px 0 0;overflow:hidden}
