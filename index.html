@@ -124,7 +124,8 @@ p{margin:0 0 1em}
 .book h2{max-width:16em;margin-left:auto;margin-right:auto}
 .book .lede{max-width:34em;margin:0 auto 32px;font-size:17px}
 .cal-card{background:var(--card);border-radius:14px;box-shadow:0 24px 60px -24px rgba(60,10,10,.45);overflow:hidden;max-width:1060px;margin:0 auto}
-.calendly-inline-widget{min-width:300px;min-height:640px}
+.calendly-inline-widget{min-width:300px;height:700px;transition:height .2s}
+.calendly-inline-widget iframe{width:100%;height:100%}
 
 /* footer */
 footer{background:var(--maroon);color:#fff;padding:40px 0 0;overflow:hidden}
@@ -323,7 +324,12 @@ src="https://www.facebook.com/tr?id=319959408553114&ev=PageView&noscript=1"
 <script>
 /* Meta Pixel: fire a Schedule event once when a Calendly booking is completed */
 (function(){var sent=false;window.addEventListener('message',function(e){
-  if(sent||!e.data||typeof e.data.event!=='string')return;
+  if(!e.data||typeof e.data.event!=='string')return;
+  if(e.data.event==='calendly.page_height'&&e.data.payload&&e.data.payload.height){
+    var h=parseInt(e.data.payload.height,10); var w=document.querySelector('.calendly-inline-widget');
+    if(w&&h>300)w.style.height=(h+10)+'px'; return;
+  }
+  if(sent)return;
   if(e.data.event==='calendly.event_scheduled'){sent=true;if(window.fbq)fbq('track','Schedule',{content_name:'Private Scale Session'});}
 });})();
 </script>
